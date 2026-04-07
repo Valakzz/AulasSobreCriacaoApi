@@ -1,0 +1,46 @@
+header{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(70, 226, 43);
+    border-radius: 30px;
+    padding: 20px;
+}
+#Alunos{
+     background-color: rgb(70, 226, 43);
+    border-radius: 30px;
+    padding: 20px;
+    list-style: none;
+
+    width: fit-content; 
+    margin: 30px auto;  
+
+    text-align: center;
+    font-size: 30px;
+   
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+.cadastroAluno{
+
+    background-color: rgb(70, 226, 43);
+    border-radius: 30px;
+    padding: 20px;
+    width: fit-content; 
+    margin: 30px auto;  
+}
+.cadastroAluno Button, input{
+    border-radius: 150px;
+}
+
+body{
+    background-color: rgb(216, 216, 216);
+}
+.cadastroAluno button:hover{
+    background-color: rgb(147, 253, 126);
+    color: white;
+    cursor: pointer;
+}
